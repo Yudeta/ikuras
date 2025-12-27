@@ -1,0 +1,47 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="EndingScene" itemID="51e79ad1-0000025e" lastModified="1374133308">
+  <timeline>
+    <DOMTimeline name="EndingScene">
+      <layers>
+        <DOMLayer name="result0" color="#4FFF4F" locked="true" autoNamed="false" visible="false">
+          <frames>
+            <DOMFrame index="0" keyMode="9728">
+              <elements>
+                <DOMSymbolInstance libraryItemName="ResultScene0" name="resultScene0" selected="true" centerPoint3DX="240" centerPoint3DY="180">
+                  <transformationPoint>
+                    <Point x="240" y="180"/>
+                  </transformationPoint>
+                </DOMSymbolInstance>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+        <DOMLayer name="result1" color="#FF800A" locked="true" autoNamed="false" visible="false">
+          <frames>
+            <DOMFrame index="0" keyMode="9728">
+              <elements>
+                <DOMSymbolInstance libraryItemName="ResultScene1" name="resultScene1" selected="true" centerPoint3DX="240" centerPoint3DY="180">
+                  <transformationPoint>
+                    <Point x="240" y="180"/>
+                  </transformationPoint>
+                </DOMSymbolInstance>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+        <DOMLayer name="result2" color="#FF4FFF" current="true" isSelected="true" autoNamed="false">
+          <frames>
+            <DOMFrame index="0" keyMode="9728">
+              <elements>
+                <DOMSymbolInstance libraryItemName="ResultScene2" name="resultScene2" selected="true" centerPoint3DX="240" centerPoint3DY="180">
+                  <transformationPoint>
+                    <Point x="240" y="180"/>
+                  </transformationPoint>
+                </DOMSymbolInstance>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>

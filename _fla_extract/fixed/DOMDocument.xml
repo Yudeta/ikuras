@@ -1,0 +1,350 @@
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" backgroundColor="#000000" width="480" height="360" frameRate="30" currentTimeline="1" xflVersion="2.2" creatorInfo="Adobe Flash Professional CS6" platform="Windows" versionInfo="Saved by Adobe Flash Windows 12.0 build 537" majorVersion="12" buildNumber="537" objectsSnapTo="false" viewAngle3D="48.8658374504694" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false" autoSaveHasPrompted="true">
+     <fonts>
+          <DOMFontItem name="フォント 1" itemID="51e5e400-00000217" font="BT-12G-LCD-Bold" size="0" id="1" sourceLastImported="1374020608" embedRanges="3"/>
+     </fonts>
+     <media>
+          <DOMSoundItem name="BGM.mp3" itemID="51e80106-00000214" linkageExportForAS="true" linkageClassName="SoundBgm" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/sound/BGM.mp3" sourceLastImported="1374159068" externalFileCRC32="419044546" externalFileSize="164410" href="BGM.mp3" soundDataHRef="M 33 1374159110.dat" format="44kHz 16bit Stereo" sampleCount="450432"/>
+          <DOMBitmapItem name="Game_BG01.png" itemID="51e5d887-000001f6" sourceExternalFilepath="../../resource/20130712_ikuras/game/png/Game_BG01.png" sourceLastImported="1373573906" externalFileCRC32="2498257456" externalFileSize="27168" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_BG01.png" bitmapDataHRef="M 6 1374017671.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Game_BG02.png" itemID="51e5d8a8-00000200" sourceExternalFilepath="../../resource/20130712_ikuras/game/png/Game_BG02.png" sourceLastImported="1373573922" externalFileCRC32="539796333" externalFileSize="27608" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_BG02.png" bitmapDataHRef="M 7 1374017704.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Game_BG03.png" itemID="51e5d8b3-00000204" sourceExternalFilepath="../../resource/20130712_ikuras/game/png/Game_BG03.png" sourceLastImported="1373573938" externalFileCRC32="1211171152" externalFileSize="28993" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_BG03.png" bitmapDataHRef="M 8 1374017715.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Game_BG04.png" itemID="51e5d8bd-00000208" sourceExternalFilepath="../../resource/20130712_ikuras/game/png/Game_BG04.png" sourceLastImported="1373573972" externalFileCRC32="3058322832" externalFileSize="29303" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_BG04.png" bitmapDataHRef="M 9 1374017725.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Game_BG05.png" itemID="51e5d8c5-0000020c" sourceExternalFilepath="../../resource/20130712_ikuras/game/png/Game_BG05.png" sourceLastImported="1373574004" externalFileCRC32="221345913" externalFileSize="29287" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_BG05.png" bitmapDataHRef="M 10 1374017733.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Game_ikura01.png" itemID="51e5f642-0000023e" linkageExportForAS="true" linkageClassName="IkuraBlock01" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_ikura01.png" sourceLastImported="1373895246" externalFileCRC32="3840832098" externalFileSize="3524" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_ikura01.png" bitmapDataHRef="M 15 1374025282.dat" frameLeft="-115200" frameTop="-115200" frameRight="-115200" frameBottom="-115200"/>
+          <DOMBitmapItem name="Game_ikura02.png" itemID="51e7b1d4-000002f3" linkageExportForAS="true" linkageClassName="IkuraBlock02" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_ikura02.png" sourceLastImported="1373895050" externalFileCRC32="2996644476" externalFileSize="3493" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_ikura02.png" bitmapDataHRef="M 26 1374138836.dat" frameLeft="-115200" frameTop="-115200" frameRight="-115200" frameBottom="-115200"/>
+          <DOMBitmapItem name="Game_ikura03.png" itemID="51e7b1d4-000002f8" linkageExportForAS="true" linkageClassName="IkuraBlock03" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_ikura03.png" sourceLastImported="1373894998" externalFileCRC32="3289954202" externalFileSize="3531" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_ikura03.png" bitmapDataHRef="M 27 1374138836.dat" frameLeft="-115200" frameTop="-115200" frameRight="-115200" frameBottom="-115200"/>
+          <DOMBitmapItem name="Game_ikura04.png" itemID="51e7b1d4-000002fd" linkageExportForAS="true" linkageClassName="IkuraBlock04" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_ikura04.png" sourceLastImported="1373894948" externalFileCRC32="3375416654" externalFileSize="3506" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_ikura04.png" bitmapDataHRef="M 28 1374138836.dat" frameLeft="-115200" frameTop="-115200" frameRight="-115200" frameBottom="-115200"/>
+          <DOMBitmapItem name="Game_ikura05.png" itemID="51e7b1d4-00000302" linkageExportForAS="true" linkageClassName="IkuraBlock05" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_ikura05.png" sourceLastImported="1373895200" externalFileCRC32="2696052248" externalFileSize="3489" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_ikura05.png" bitmapDataHRef="M 29 1374138836.dat" frameLeft="-115200" frameTop="-115200" frameRight="-115200" frameBottom="-115200"/>
+          <DOMBitmapItem name="Game_ikura06.png" itemID="51e7b1d4-00000307" linkageExportForAS="true" linkageClassName="IkuraBlock06" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_ikura06.png" sourceLastImported="1373895146" externalFileCRC32="3543830342" externalFileSize="3530" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_ikura06.png" bitmapDataHRef="M 30 1374138836.dat" frameLeft="-115200" frameTop="-115200" frameRight="-115200" frameBottom="-115200"/>
+          <DOMBitmapItem name="Game_ikura07.png" itemID="51e7b1d4-0000030c" linkageExportForAS="true" linkageClassName="IkuraBlock07" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_ikura07.png" sourceLastImported="1373895100" externalFileCRC32="4228730977" externalFileSize="3534" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_ikura07.png" bitmapDataHRef="M 31 1374138836.dat" frameLeft="-115200" frameTop="-115200" frameRight="-115200" frameBottom="-115200"/>
+          <DOMBitmapItem name="Game_jump01.png" itemID="51e5e551-00000224" sourceExternalFilepath="../../resource/20130712_ikuras/game/png/Game_jump01.png" sourceLastImported="1373573634" externalFileCRC32="50007699" externalFileSize="6018" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_jump01.png" bitmapDataHRef="M 12 1374020945.dat" frameRight="1200" frameBottom="2320"/>
+          <DOMBitmapItem name="Game_jump02.png" itemID="51e5e696-0000022b" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_jump02.png" sourceLastImported="1373573654" externalFileCRC32="756879975" externalFileSize="6146" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_jump02.png" bitmapDataHRef="M 13 1374021270.dat" frameRight="1200" frameBottom="2320"/>
+          <DOMBitmapItem name="Game_moji.png" itemID="51e5eb89-00000234" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_moji.png" sourceLastImported="1373898400" externalFileCRC32="3255041969" externalFileSize="4287" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_moji.png" bitmapDataHRef="M 14 1374022537.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Game_over.png" itemID="51e5d84a-000001f2" sourceExternalFilepath="../../resource/20130712_ikuras/game/png/Game_over.png" sourceLastImported="1373895760" externalFileCRC32="384022102" externalFileSize="3093" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_over.png" bitmapDataHRef="M 5 1374017610.dat" frameRight="4700" frameBottom="640"/>
+          <DOMBitmapItem name="Game_shake01.png" itemID="51e79f65-00000291" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_shake01.png" sourceLastImported="1373894750" externalFileCRC32="46708469" externalFileSize="21964" originalCompressionType="lossless" quality="50" href="Game_shake01.png" bitmapDataHRef="M 22 1374134117.dat" frameRight="3620" frameBottom="1240"/>
+          <DOMBitmapItem name="Game_shake02.png" itemID="51e79fc4-0000029a" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_shake02.png" sourceLastImported="1373894782" externalFileCRC32="1751416215" externalFileSize="41969" originalCompressionType="lossless" quality="50" href="Game_shake02.png" bitmapDataHRef="M 23 1374134212.dat" frameRight="8320" frameBottom="3500"/>
+          <DOMBitmapItem name="Game_shake03.png" itemID="51e79fe1-000002a3" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_shake03.png" sourceLastImported="1373894808" externalFileCRC32="792857560" externalFileSize="61708" originalCompressionType="lossless" quality="50" href="Game_shake03.png" bitmapDataHRef="M 24 1374134241.dat" frameRight="8480" frameBottom="5340"/>
+          <DOMBitmapItem name="Game_shake04.png" itemID="51e79ffb-000002ac" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/game/png/Game_shake04.png" sourceLastImported="1373894840" externalFileCRC32="3879283788" externalFileSize="81192" originalCompressionType="lossless" quality="50" href="Game_shake04.png" bitmapDataHRef="M 25 1374134267.dat" frameRight="8440" frameBottom="5700"/>
+          <DOMBitmapItem name="Game_stage.png" itemID="51e59fc8-000001ea" sourceExternalFilepath="../../resource/20130712_ikuras/game/png/Game_stage.png" sourceLastImported="1373794332" externalFileCRC32="2064983400" externalFileSize="8659" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_stage.png" bitmapDataHRef="M 3 1374003144.dat" frameRight="3840" frameBottom="7000"/>
+          <DOMBitmapItem name="Game_water.png" itemID="51e5e4f8-0000021b" sourceExternalFilepath="../../resource/20130712_ikuras/game/png/Game_water.png" sourceLastImported="1373573694" externalFileCRC32="3793262640" externalFileSize="16412" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Game_water.png" bitmapDataHRef="M 11 1374020856.dat" frameRight="2360" frameBottom="2360"/>
+          <DOMSoundItem name="jump.mp3" itemID="51e8012d-00000218" linkageExportForAS="true" linkageClassName="SoundJump" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/sound/jump.mp3" sourceLastImported="1374159143" externalFileCRC32="487140572" externalFileSize="23557" href="jump.mp3" soundDataHRef="M 34 1374159149.dat" format="44kHz 16bit Stereo" sampleCount="33408" exportFormat="1" exportBits="7" dataLength="12121" exportNative="true" cacheFormat="5kHz 8bit Stereo" cachedSampleCount="4176"/>
+          <DOMSoundItem name="result.mp3" itemID="51e8012d-0000021c" linkageExportForAS="true" linkageClassName="SoundResult" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/sound/result.mp3" sourceLastImported="1374159090" externalFileCRC32="834374576" externalFileSize="177784" href="result.mp3" soundDataHRef="M 35 1374159149.dat" format="44kHz 16bit Stereo" sampleCount="487296"/>
+          <DOMBitmapItem name="Result_01.png" itemID="51e5a035-000001ee" sourceExternalFilepath="../../resource/20130712_ikuras/ending/Result_01.png" sourceLastImported="1373585943" externalFileCRC32="2244208992" externalFileSize="398743" originalCompressionType="lossless" quality="50" href="Result_01.png" bitmapDataHRef="M 4 1374003253.dat" frameLeft="-115200" frameTop="-115200" frameRight="-115200" frameBottom="-115200"/>
+          <DOMBitmapItem name="Result_01a.png" itemID="51e79b8d-0000027c" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/ending/Result_01a.png" sourceLastImported="1374068500" externalFileCRC32="2048223382" externalFileSize="185655" originalCompressionType="lossless" quality="50" href="Result_01a.png" bitmapDataHRef="M 18 1374133133.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Result_01b.png" itemID="51e79bd6-00000281" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/ending/Result_01b.png" sourceLastImported="1374191050" externalFileCRC32="1981594175" externalFileSize="219559" originalCompressionType="lossless" quality="50" href="Result_01b.png" bitmapDataHRef="M 19 1374133206.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Result_02a.png" itemID="51e79b55-0000026a" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/ending/Result_02a.png" sourceLastImported="1374068530" externalFileCRC32="1473812391" externalFileSize="221413" originalCompressionType="lossless" quality="50" href="Result_02a.png" bitmapDataHRef="M 16 1374133077.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Result_02b.png" itemID="51e79c2e-00000287" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/ending/Result_02b.png" sourceLastImported="1374068542" externalFileCRC32="153994122" externalFileSize="255076" originalCompressionType="lossless" quality="50" href="Result_02b.png" bitmapDataHRef="M 20 1374133294.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Result_03a.png" itemID="51e79b6b-00000273" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/ending/Result_03a.png" sourceLastImported="1374068594" externalFileCRC32="2333988518" externalFileSize="275948" originalCompressionType="lossless" quality="50" href="Result_03a.png" bitmapDataHRef="M 17 1374133099.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Result_03b.png" itemID="51e79c68-0000028d" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/ending/Result_03b.png" sourceLastImported="1374068610" externalFileCRC32="3377863634" externalFileSize="263492" originalCompressionType="lossless" quality="50" href="Result_03b.png" bitmapDataHRef="M 21 1374133352.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMSoundItem name="rot.wav" itemID="51e80157-0000022d" linkageExportForAS="true" linkageClassName="SoundRot" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/sound/rot.wav" sourceLastImported="1374060730" externalFileCRC32="3791630750" externalFileSize="80856" href="rot.wav" soundDataHRef="M 39 1374159191.dat" format="44kHz 16bit Mono" sampleCount="35612"/>
+          <DOMSoundItem name="shake.wav" itemID="51e80157-00000225" linkageExportForAS="true" linkageClassName="SoundShake" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/sound/shake.wav" sourceLastImported="1374060844" externalFileCRC32="633058691" externalFileSize="96380" href="shake.wav" soundDataHRef="M 37 1374159191.dat" format="44kHz 16bit Mono" sampleCount="43385"/>
+          <DOMSoundItem name="SoundGameover" itemID="51e80184-00000232" linkageExportForAS="true" linkageClassName="SoundGameover" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/sound/gameover.mp3" sourceLastImported="1374159128" href="SoundGameover.mp3" soundDataHRef="M 36 1374159180.dat" format="44kHz 16bit Stereo" sampleCount="118656"/>
+          <DOMSoundItem name="start.wav" itemID="51e80157-00000229" linkageExportForAS="true" linkageClassName="SoundStart" sourceExternalFilepath="C:/projects/dailyportalz/resource/20130712_ikuras/sound/start.wav" sourceLastImported="1374060072" externalFileCRC32="893271182" externalFileSize="82052" href="start.wav" soundDataHRef="M 38 1374159191.dat" format="44kHz 16bit Mono" sampleCount="36669"/>
+          <DOMBitmapItem name="Title_BG.png" itemID="51e59e98-000001d7" sourceExternalFilepath="../../resource/20130712_ikuras/title/Title_BG.png" sourceLastImported="1373585839" externalFileCRC32="267483079" externalFileSize="20956" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Title_BG.png" bitmapDataHRef="M 1 1374002840.dat" frameRight="9600" frameBottom="7200"/>
+          <DOMBitmapItem name="Title_play.png" itemID="51e59eae-000001de" sourceExternalFilepath="../../resource/20130712_ikuras/title/Title_play.png" sourceLastImported="1373585840" externalFileCRC32="1977097732" externalFileSize="2909" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Title_play.png" bitmapDataHRef="M 2 1374002862.dat" frameRight="1400" frameBottom="320"/>
+     </media>
+     <symbols>
+          <Include href="BlockFieldRoot.xml" loadImmediate="false" itemID="51e5f25e-00000236" lastModified="1374024286"/>
+          <Include href="EndingScene.xml" loadImmediate="false" itemID="51e79ad1-0000025e" lastModified="1374133308"/>
+          <Include href="GameoverDisp.xml" loadImmediate="false" itemID="51e5dcb1-0000020e" lastModified="1374110562"/>
+          <Include href="LineBreakEffect1.xml" loadImmediate="false" itemID="51e79fa2-00000293" lastModified="1374134608"/>
+          <Include href="LineBreakEffect2.xml" loadImmediate="false" itemID="51e79fd1-0000029c" lastModified="1374134790"/>
+          <Include href="LineBreakEffect3.xml" loadImmediate="false" itemID="51e79feb-000002a5" lastModified="1374134765"/>
+          <Include href="LineBreakEffect4.xml" loadImmediate="false" itemID="51e7a003-000002ae" lastModified="1374134734"/>
+          <Include href="PlayBg.xml" loadImmediate="false" itemID="51e5d896-000001f8" lastModified="1374119831"/>
+          <Include href="ResultScene0.xml" loadImmediate="false" itemID="51e79b46-00000263" lastModified="1374138477"/>
+          <Include href="ResultScene1.xml" loadImmediate="false" itemID="51e79b61-0000026c" lastModified="1374138495"/>
+          <Include href="ResultScene2.xml" loadImmediate="false" itemID="51e79b75-00000275" lastModified="1374138378"/>
+          <Include href="SalmonJumpEffect.xml" itemID="51e5e52d-0000021d" lastModified="1374022370"/>
+          <Include href="SalmonJumpRoot.xml" loadImmediate="false" itemID="51e5e962-0000022d" lastModified="1374021986"/>
+          <Include href="TitlePlayButton.xml" loadImmediate="false" itemID="51e59f6c-000001e0" lastModified="1374003088"/>
+          <Include href="シンボル 1.xml" loadImmediate="false" itemID="51e7a13a-000002b3" lastModified="1374134586"/>
+          <Include href="シンボル 2.xml" loadImmediate="false" itemID="51e7a1bb-000002bb" lastModified="1374134715"/>
+          <Include href="シンボル 3.xml" loadImmediate="false" itemID="51e7a1de-000002c0" lastModified="1374134750"/>
+          <Include href="シンボル 4.xml" loadImmediate="false" itemID="51e7a1fa-000002c5" lastModified="1374134778"/>
+          <Include href="シンボル 5.xml" loadImmediate="false" itemID="51e7ae07-000002ca" lastModified="1374137863"/>
+          <Include href="シンボル 6.xml" loadImmediate="false" itemID="51e7aeb0-000002d0" lastModified="1374138032"/>
+          <Include href="シンボル 7.xml" loadImmediate="false" itemID="51e7af24-000002d5" lastModified="1374138148"/>
+          <Include href="シンボル 8.xml" loadImmediate="false" itemID="51e7af5f-000002da" lastModified="1374138207"/>
+          <Include href="シンボル 9.xml" loadImmediate="false" itemID="51e7af6d-000002df" lastModified="1374138221"/>
+          <Include href="シンボル 10.xml" loadImmediate="false" itemID="51e7afae-000002e4" lastModified="1374138286"/>
+          <Include href="シンボル 11.xml" loadImmediate="false" itemID="51e7afb8-000002e9" lastModified="1374138296"/>
+          <Include href="トゥイーン 1.xml" itemIcon="1" loadImmediate="false" itemID="51e7ae29-000002ce" lastModified="1374137897"/>
+     </symbols>
+     <timelines>
+          <DOMTimeline name="シーン 1" currentFrame="9">
+               <layers>
+                    <DOMLayer name="label" color="#4FFF4F" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="4" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="4" duration="5" name="title" labelType="name" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" name="play" labelType="name" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="14" name="ending" labelType="name" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="title" color="#9933CC" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="4" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="4" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance libraryItemName="Title_BG.png"/>
+                                        <DOMSymbolInstance libraryItemName="TitlePlayButton" name="titlePlayButton" centerPoint3DX="128" centerPoint3DY="250">
+                                             <matrix>
+                                                  <Matrix tx="93" ty="242"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="35" y="8"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="gameover" color="#4FFFFF" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="GameoverDisp" name="gameoverDisp" centerPoint3DX="241.5" centerPoint3DY="180">
+                                             <matrix>
+                                                  <Matrix tx="124" ty="164"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="117.5" y="16"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="鮭ジャンプ" color="#FF4F4F" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="SalmonJumpRoot" name="salmonJumpRoot">
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="disp" color="#4FFF4F" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance libraryItemName="Game_moji.png"/>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="text" color="#4F80FF" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMDynamicText name="salmonNumDisp" fontRenderingMode="standard" width="100" height="24" lineType="multiline">
+                                             <matrix>
+                                                  <Matrix tx="27" ty="45"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>00</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="center" aliasText="false" size="24" bitmapSize="480" face="BT-12G-LCD-Bold" fillColor="#FFFFFF"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMDynamicText>
+                                        <DOMDynamicText name="levelDisp" fontRenderingMode="standard" width="100" height="24" lineType="multiline">
+                                             <matrix>
+                                                  <Matrix tx="27" ty="117"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>00</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="center" aliasText="false" size="24" bitmapSize="480" face="BT-12G-LCD-Bold" fillColor="#FFFFFF"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMDynamicText>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="blockField" color="#9933CC" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="BlockFieldRoot" name="blockFieldRoot">
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="play" color="#FF800A" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance libraryItemName="Game_stage.png">
+                                             <matrix>
+                                                  <Matrix tx="144"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="salmon4" color="#808080" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="LineBreakEffect4" name="lineBreakEffect4" centerPoint3DX="211" centerPoint3DY="142.5">
+                                             <transformationPoint>
+                                                  <Point x="211" y="142.5"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="salmon3" color="#4FFFFF" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="LineBreakEffect3" name="lineBreakEffect3" centerPoint3DX="212" centerPoint3DY="133.5">
+                                             <transformationPoint>
+                                                  <Point x="212" y="133.5"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="salmon2" color="#FF4FFF" locked="true" current="true" isSelected="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="LineBreakEffect2" name="lineBreakEffect2" centerPoint3DX="208" centerPoint3DY="87.5">
+                                             <transformationPoint>
+                                                  <Point x="208" y="87.5"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="salmon1" color="#FF800A" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="LineBreakEffect1" name="lineBreakEffect1" centerPoint3DX="90.5" centerPoint3DY="31">
+                                             <transformationPoint>
+                                                  <Point x="90.5" y="31"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="playBG" color="#808080" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="PlayBg" name="playBg" centerPoint3DX="240" centerPoint3DY="180">
+                                             <transformationPoint>
+                                                  <Point x="240" y="180"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="ending" color="#FF4FFF" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="14" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="14" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="EndingScene" name="endingScene" centerPoint3DX="240" centerPoint3DY="180">
+                                             <transformationPoint>
+                                                  <Point x="240" y="180"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
+     </timelines>
+     <PrinterSettings/>
+     <publishHistory>
+          <PublishItem publishSize="409650" publishTime="1374160668" publishDebug="true"/>
+          <PublishItem publishSize="409593" publishTime="1374160623" publishDebug="true"/>
+          <PublishItem publishSize="348679" publishTime="1374158248" publishDebug="true"/>
+          <PublishItem publishSize="342552" publishTime="1374138666" publishDebug="true"/>
+          <PublishItem publishSize="342632" publishTime="1374138409" publishDebug="true"/>
+          <PublishItem publishSize="341900" publishTime="1374137594" publishDebug="true"/>
+          <PublishItem publishSize="341800" publishTime="1374137338" publishDebug="true"/>
+          <PublishItem publishSize="341795" publishTime="1374137279" publishDebug="true"/>
+          <PublishItem publishSize="341204" publishTime="1374135710" publishDebug="true"/>
+          <PublishItem publishSize="341197" publishTime="1374135700" publishDebug="true"/>
+          <PublishItem publishSize="341208" publishTime="1374135691" publishDebug="true"/>
+          <PublishItem publishSize="341196" publishTime="1374135533" publishDebug="true"/>
+          <PublishItem publishSize="341190" publishTime="1374135464" publishDebug="true"/>
+          <PublishItem publishSize="341180" publishTime="1374135436" publishDebug="true"/>
+          <PublishItem publishSize="340738" publishTime="1374134883" publishDebug="true"/>
+          <PublishItem publishSize="299777" publishTime="1374133765" publishDebug="true"/>
+          <PublishItem publishSize="299709" publishTime="1374133651" publishDebug="true"/>
+          <PublishItem publishSize="188485" publishTime="1374120823"/>
+          <PublishItem publishSize="192416" publishTime="1374120695" publishDebug="true"/>
+          <PublishItem publishSize="192376" publishTime="1374120523" publishDebug="true"/>
+     </publishHistory>
+</DOMDocument>

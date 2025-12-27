@@ -1,0 +1,61 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="GameoverDisp" itemID="51e5dcb1-0000020e" lastModified="1374110562">
+  <timeline>
+    <DOMTimeline name="GameoverDisp" currentFrame="74">
+      <layers>
+        <DOMLayer name="レイヤー 1" color="#4FFF4F" current="true" isSelected="true">
+          <frames>
+            <DOMFrame index="0" duration="14" keyMode="9728">
+              <elements>
+                <DOMBitmapInstance selected="true" libraryItemName="Game_over.png"/>
+              </elements>
+            </DOMFrame>
+            <DOMFrame index="14" duration="15" keyMode="9728">
+              <elements/>
+            </DOMFrame>
+            <DOMFrame index="29" duration="15" keyMode="9728">
+              <elements>
+                <DOMBitmapInstance selected="true" libraryItemName="Game_over.png"/>
+              </elements>
+            </DOMFrame>
+            <DOMFrame index="44" duration="15" keyMode="9728">
+              <elements/>
+            </DOMFrame>
+            <DOMFrame index="59" duration="15" keyMode="9728">
+              <elements>
+                <DOMBitmapInstance selected="true" libraryItemName="Game_over.png"/>
+              </elements>
+            </DOMFrame>
+            <DOMFrame index="74" duration="15" keyMode="9728">
+              <elements/>
+            </DOMFrame>
+            <DOMFrame index="89" duration="31" keyMode="9728">
+              <elements>
+                <DOMBitmapInstance libraryItemName="Game_over.png"/>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+        <DOMLayer name="スクリプト" color="#9933CC" autoNamed="false">
+          <frames>
+            <DOMFrame index="0" duration="119" keyMode="9728">
+              <Actionscript>
+                <script><![CDATA[stop();//ムービークリップの再生を停止する
+dispatchEvent(new Event("onMovieComp"));//"onMovieComp"イベントを送信
+]]></script>
+              </Actionscript>
+              <elements/>
+            </DOMFrame>
+            <DOMFrame index="119" keyMode="9728">
+              <Actionscript>
+                <script><![CDATA[stop();//ムービークリップの再生を停止する
+dispatchEvent(new Event("onMovieComp"));//"onMovieComp"イベントを送信
+]]></script>
+              </Actionscript>
+              <elements/>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>
